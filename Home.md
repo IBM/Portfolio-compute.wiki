@@ -41,13 +41,10 @@ The Instruments Analytics service is used to compute analytics on securities. Th
 This journey walks you through the steps required to build a web app integrating this sophisticated analysis. It includes a simplified user interface that will demonstrate how to collect information on what to compute from the user, and either display results in a web app or return them in CSV format for analysis on a user’s desktop or other application.
 
 # Flow
-* [FlowDiagram](https://ibm.ent.box.com/file/237016227908)
+* [FlowDiagram](https://ibm.ent.box.com/file/245823786152)
 
 Flow Steps:
-1. The user/firm seeds the Investment Portfolio service with information prior to running, including eligible investments, benchmarks, and any user portfolios. This in turn populates choice in the UI.
-2. The user accesses the web interface and supplies their goals, requirements, and constraints.
-3. The client preferences are submitted and supplemented with information from the Portfolio Service to construct the optimizer payload submitted to the Portfolio Optimizer Service.
-4. The results of the optimization are returned to the user interface for subsequent iteration or analysis. 
+1.  
 
 # Included components
 * [Investment Portfolio](https://console.bluemix.net/catalog/services/investment-portfolio?cm=IBMCode-_--_-included_components-_-investment-portfolio&cm_sp=dw-bluemix-_-code-_-devcenter&cm_mc_uid=&cm_mc_sid_50200000=&env_id=ibm%3Ayp%3Aus-south)
