@@ -21,7 +21,7 @@ Leverage full revaluation cashflow models in a single line of code to more readi
 
 # Code
 
-* https://github.com/IBM/Portfolio-Optimize
+* https://github.com/IBM/Portfolio-compute
 
 # Demo
 
@@ -51,7 +51,7 @@ Flow Steps:
 
 # Included components
 * [Investment Portfolio](https://console.bluemix.net/catalog/services/investment-portfolio?cm=IBMCode-_--_-included_components-_-investment-portfolio&cm_sp=dw-bluemix-_-code-_-devcenter&cm_mc_uid=&cm_mc_sid_50200000=&env_id=ibm%3Ayp%3Aus-south)
-* [Portfolio Optimization](https://console.bluemix.net/docs/services/fss-financial-optimization-service/aboutPortfolioOptimization.html?cm_mc_uid=36864466596414929688669&cm_mc_sid_50200000=#about_portfolio_optimization)
+* [Instrument Analytics](https://console.bluemix.net/catalog/services/simulated-instrument-analytics)
 * [Cloud Foundry](https://cloudfoundry.org/?cm=IBMCode-_--_-included_components-_-cloud-foundry)
 # Featured technologies
 * [IBM Cloud for Financial Services](https://developer.ibm.com/finance/)
